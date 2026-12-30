@@ -1,0 +1,26 @@
+# OS & editor junk
+.DS_Store
+*.swp
+*~
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Never commit runtime databases, session state, or secrets
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+snapshot.json
+.last_save_ts
+.save.lock
+.env
+.env.*
+*.pem
+*.key
+*secret*
+*token*
+*.zsh_history

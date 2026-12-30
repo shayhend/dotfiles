@@ -1,0 +1,23 @@
+# Ghostty Configuration
+
+# Alt keybindings in tmux and reliable mouse bypass inside terminal UIs
+macos-option-as-alt = true
+mouse-shift-capture = never
+keybind = cmd+shift+m=toggle_mouse_reporting
+
+# Cmd+S / Cmd+R: Save & restore tmux sessions (routed to tmux user-keys)
+keybind = cmd+s=text:\x1b[9001~
+keybind = cmd+r=text:\x1b[9002~
+
+# Warm off-white theme with readable dark text & ANSI palette
+theme = GitHub Light Default
+background = #f4efe6
+window-theme = light
+cursor-text = #f4efe6
+selection-background = #d4e8ff
+selection-foreground = #1f2328
+
+# Subtle rainforest background texture (9% opacity)
+background-image = ~/.config/ghostty/rainforest.jpg
+background-image-opacity = 0.09
+background-image-fit = cover
